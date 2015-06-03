@@ -11,5 +11,6 @@ Abaixo segue lista de features planejadas para o projeto.
 * Edição de Perfil de Usuario
 * Controle de Tempo para Tarefas
 * Controle de horas de trabalho
+* Campo para URL Wiki em estoria.
 
 
