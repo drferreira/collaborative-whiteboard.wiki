@@ -9,5 +9,7 @@ Abaixo segue lista de features planejadas para o projeto.
 * Adição de Tareas a um iteração
 * Confirmação de usuario por email
 * Edição de Perfil de Usuario
+* Controle de Tempo para Tarefas
+* Controle de horas de trabalho
 
 
