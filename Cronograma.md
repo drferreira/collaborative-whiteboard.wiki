@@ -1,7 +1,7 @@
 Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
-# Próximas features:
+### Próximas features:
 
 * Adição de filtros para Backlog
 * Possibilidade de Editar Area em Tela de Backlog
