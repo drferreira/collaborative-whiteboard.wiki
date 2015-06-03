@@ -1,4 +1,5 @@
 Ola amigo!
+Abaixo segue lista de features planejadas para o projeto.
 
 # Próximas features:
 
