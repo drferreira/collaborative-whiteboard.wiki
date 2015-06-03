@@ -1,0 +1,12 @@
+Ola amigo!
+
+# Próximas features:
+
+* Adição de filtros para Backlog
+* Possibilidade de Editar Area em Tela de Backlog
+* Possibilidade de Analisar Estoria
+* Adição de Tareas a um iteração
+* Confirmação de usuario por email
+* Edição de Perfil de Usuario
+
+
