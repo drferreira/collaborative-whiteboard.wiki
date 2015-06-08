@@ -3,6 +3,7 @@ Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
 
+* Adição de Pop-up com Resumo da Estoria
 * Adição de filtros para Backlog
 * Possibilidade de Editar Area em Tela de Backlog
 * Possibilidade de Analisar Estoria
