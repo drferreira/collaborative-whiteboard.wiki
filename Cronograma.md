@@ -7,11 +7,13 @@ Abaixo segue lista de features planejadas para o projeto.
 * Adição de Pop-up com Resumo da Estoria
 * Adição de filtros para Backlog
 * Possibilidade de Editar Area em Tela de Backlog
-* Possibilidade de Analisar Estoria
-* Adição de Tareas a um iteração
+* Adição de Tareas a uma iteração
 * Confirmação de usuario por email
+* Submeter arquivo a uma determinada estoria
+* Controle de estorias por servidor
 * Edição de Perfil de Usuario
 * Controle de Tempo para Tarefas
 * Controle de horas de trabalho
 * (OK) Visualizar detalhamente de uma tarefa
+* (OK) Possibilidade de Analisar Estoria
 
