@@ -4,7 +4,7 @@ Abaixo segue lista de features planejadas para o projeto.
 ### Próximas features:
 
 
-* Submeter arquivo a uma determinada estoria
+* Controle de Iteração
 * Adição de Pop-up com Resumo da Estoria
 * Adição de filtros para Backlog
 * Possibilidade de Editar Area em Tela de Backlog
@@ -14,6 +14,7 @@ Abaixo segue lista de features planejadas para o projeto.
 * Edição de Perfil de Usuario
 * Controle de Tempo para Tarefas
 * Controle de horas de trabalho
+* (OK) Submeter arquivo a uma determinada estoria
 * (OK) Campo para URL Wiki em estoria.
 * (OK) Visualizar detalhamente de uma tarefa
 * (OK) Possibilidade de Analisar Estoria
