@@ -14,6 +14,7 @@ Abaixo segue lista de features planejadas para o projeto.
 * Edição de Perfil de Usuario
 * Controle de Tempo para Tarefas
 * Controle de horas de trabalho
+* Finalização Forçada de uma estoria
 * Remoção de Arquivo que foi feito Upload
 * (OK) Submeter arquivo a uma determinada estoria
 * (OK) Campo para URL Wiki em estoria.
