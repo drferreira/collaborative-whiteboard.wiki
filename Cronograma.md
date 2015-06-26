@@ -4,7 +4,6 @@ Abaixo segue lista de features planejadas para o projeto.
 ### Próximas features:
 
 
-* Controle de Iteração
 * Adição de Pop-up com Resumo da Estoria
 * Adição de filtros para Backlog
 * Possibilidade de Editar Area em Tela de Backlog
@@ -16,6 +15,7 @@ Abaixo segue lista de features planejadas para o projeto.
 * Controle de horas de trabalho
 * Finalização Forçada de uma estoria
 * Remoção de Arquivo que foi feito Upload
+* (OK) Criação de Nova Iteração
 * (OK) Submeter arquivo a uma determinada estoria
 * (OK) Campo para URL Wiki em estoria.
 * (OK) Visualizar detalhamente de uma tarefa
