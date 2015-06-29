@@ -3,8 +3,8 @@ Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
 
-* (Andamento) Trocar Abrir Storia para duplo clique
-* Edição de Iterações
+* (Andamento) Edição de Iterações
+* Trocar Abrir Storia para duplo clique
 * Adição de Pop-up com Resumo da Estoria
 * Adição de filtros para Backlog
 * Possibilidade de Editar Area em Tela de Backlog
