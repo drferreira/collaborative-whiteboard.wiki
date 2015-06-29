@@ -3,7 +3,6 @@ Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
 
-* (Andamento) Trocar Input Areas por Editor (Stories)
 * Trocar Abrir Storia para duplo clique
 * Edição de Iterações
 * Adição de Pop-up com Resumo da Estoria
@@ -17,7 +16,8 @@ Abaixo segue lista de features planejadas para o projeto.
 * Controle de horas de trabalho
 * Finalização Forçada de uma estoria
 * Remoção de Arquivo que foi feito Upload
-* (ok) Criação de Nova Iteração
+* (OK) Trocar Input Areas por Editor (Stories)
+* (OK) Criação de Nova Iteração
 * (OK) Submeter arquivo a uma determinada estoria
 * (OK) Campo para URL Wiki em estoria.
 * (OK) Visualizar detalhamente de uma tarefa
