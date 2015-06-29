@@ -3,7 +3,7 @@ Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
 
-* Trocar Input Areas por Editor (Stories)
+* (Andamento) Trocar Input Areas por Editor (Stories)
 * Edição de Iterações
 * Adição de Pop-up com Resumo da Estoria
 * Adição de filtros para Backlog
