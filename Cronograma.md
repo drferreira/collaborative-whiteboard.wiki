@@ -2,8 +2,7 @@ Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
-
-
+* (Andamento) Edição de Storias nas Iterações
 * Trocar Abrir Storia para duplo clique
 * Adição de Pop-up com Resumo da Estoria
 * Adição de filtros para Backlog
@@ -15,7 +14,6 @@ Abaixo segue lista de features planejadas para o projeto.
 * Controle de Tempo para Tarefas
 * Controle de horas de trabalho
 * Finalização Forçada de uma estoria
-* (OK) Edição de Storias nas Iterações
 * (OK) Remoção de Arquivo que foi feito Upload
 * (OK) Trocar Input Areas por Editor (Stories)
 * (OK) Criação de Nova Iteração
