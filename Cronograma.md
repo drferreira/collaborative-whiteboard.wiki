@@ -13,7 +13,7 @@ Abaixo segue lista de features planejadas para o projeto.
 * Controle de Tempo para Tarefas
 * Controle de horas de trabalho
 * Finalização Forçada de uma estoria
-* (ok) Edição de Storias nas Iterações
+* (OK) Edição de Storias nas Iterações
 * (OK) Remoção de Arquivo que foi feito Upload
 * (OK) Trocar Input Areas por Editor (Stories)
 * (OK) Criação de Nova Iteração
