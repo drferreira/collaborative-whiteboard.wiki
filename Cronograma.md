@@ -2,12 +2,10 @@ Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
-* (Andamento) Reformulação de Backlog
+* (Andamento) Abrir detalhes da estoria dentro da pagina iteração
 * Visualização de tarefas no Quadro
-* Abrir detalhes da estoria dentro da pagina iteração
 * Trocar Abrir Storia para duplo clique
 * Adição de Pop-up com Resumo da Estoria
-* Adição de filtros para Backlog
 * Possibilidade de Editar Area em Tela de Backlog
 * Confirmação de usuario por email
 * Controle de estorias por servidor
@@ -15,6 +13,8 @@ Abaixo segue lista de features planejadas para o projeto.
 * Controle de Tempo para Tarefas
 * Controle de horas de trabalho
 * Finalização Forçada de uma estoria
+* (OK) Adição de filtros para Backlog
+* (OK) Reformulação de Backlog
 * (OK) Adição de Storias a uma iteração
 * (OK) Edição de Storias nas Iterações
 * (OK) Remoção de Arquivo que foi feito Upload
