@@ -2,7 +2,7 @@ Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
-* Visualização de tarefas no Quadro
+* (Andamento) Visualização de tarefas no Quadro
 * Abrir detalhes da estoria dentro da pagina iteração
 * Adição de Pop-up com Resumo da Estoria
 * Possibilidade de Editar Area em Tela de Backlog
