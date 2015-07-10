@@ -2,9 +2,8 @@ Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
-* (Andamento) Abrir detalhes da estoria dentro da pagina iteração
 * Visualização de tarefas no Quadro
-* Trocar Abrir Storia para duplo clique
+* Abrir detalhes da estoria dentro da pagina iteração
 * Adição de Pop-up com Resumo da Estoria
 * Possibilidade de Editar Area em Tela de Backlog
 * Confirmação de usuario por email
