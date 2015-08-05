@@ -2,7 +2,8 @@ Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
-* Correção de Chat
+* Correções Layout + Chat
+* Ordenar Tarefas
 * Troca de mecanismo de deleção de tarefa
 * Adicionar dados da iteração na tela de configuração
 * Adicionar Validação para Edição de Branch (Nome)
