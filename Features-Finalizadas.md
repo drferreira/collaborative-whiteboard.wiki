@@ -1,3 +1,4 @@
+* Visualização de tarefas no Quadro
 * Adição de filtros para Backlog
 * Reformulação de Backlog
 * Adição de Storias a uma iteração
