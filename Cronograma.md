@@ -2,6 +2,7 @@ Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
+* Correção de Chat
 * Adicionar dados da iteração na tela de configuração
 * Adicionar Validação para Edição de Branch (Nome)
 * Abrir detalhes da estoria dentro da pagina iteração
