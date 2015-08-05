@@ -2,7 +2,6 @@ Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
-* (ok) Visualização de tarefas no Quadro
 * Adicionar dados da iteração na tela de configuração
 * Adicionar Validação para Edição de Branch (Nome)
 * Abrir detalhes da estoria dentro da pagina iteração
