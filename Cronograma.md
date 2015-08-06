@@ -2,9 +2,8 @@ Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
-* Correções Layout + Chat
-* Ordenar Tarefas
-* Correção Varchar para Text - Descrições de Tarefas
+* (OK - Falta Deploy : corrections-laytou) Correções Layout + Chat + Varcar para Text Tarefa
+* (Andamento) Ordenar Tarefas
 * Troca de mecanismo de deleção de tarefa
 * Adicionar dados da iteração na tela de configuração
 * Adicionar Validação para Edição de Branch (Nome)
