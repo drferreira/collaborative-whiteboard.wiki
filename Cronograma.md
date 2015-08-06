@@ -5,6 +5,7 @@ Abaixo segue lista de features planejadas para o projeto.
 * (OK - Falta Deploy : corrections-laytou) Correções Layout + Chat + Varcar para Text Tarefa
 * (Andamento) Ordenar Tarefas
 * Troca de mecanismo de deleção de tarefa
+* Link para disponibilizar quadro
 * Adicionar dados da iteração na tela de configuração
 * Adicionar Validação para Edição de Branch (Nome)
 * Abrir detalhes da estoria dentro da pagina iteração
