@@ -5,23 +5,25 @@ O sistema CW possibilidade que clientes consumam dados sobre o Quadro disponivel
 _JAVASCRIPT_
 
 **Conexão** <br />
-> `socket = new WebSocket('ws://www.example.com:8000/cw/whiteboard');`
+```javascript
+ `socket = new WebSocket('ws://www.example.com:8000/cw/whiteboard');`
+```
 
 
 **Registrar** <br />
+```javascript
+     `socket.onclose = function (evt) {`
+            // Ação ao Socket Fechar
+     `};`
 
->     `socket.onclose = function (evt) {`
->            // Ação ao Socket Fechar
->     `};`
+     `socket.onerror = function (evt) {`
+           // Ação ao Socket apresentar Erro
+     `};`
 
->     `socket.onerror = function (evt) {`
->           // Ação ao Socket apresentar Erro
->     `};`
-
->     `socket.onmessage = function (evt) {`
->         // Ação ao Socket receber atualização
->     `};`
-
+     `socket.onmessage = function (evt) {`
+         // Ação ao Socket receber atualização
+     `};`
+```
 **JSon** <br />
 
 ```json
@@ -92,3 +94,4 @@ _JAVASCRIPT_
   ],
   "updateDate": "Aug 6, 2015 12:52:48 PM"
 }
+```
