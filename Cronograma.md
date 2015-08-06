@@ -3,7 +3,7 @@ Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
 * (OK - Falta Deploy : corrections-laytou) Correções Layout + Chat + Varcar para Text Tarefa
-* (Andamento) Ordenar Tarefas
+* (OK - Falta Deploy : branch-code) Ordenar Tarefas
 * Remover time session
 * Troca de mecanismo de deleção de tarefa
 * Link para disponibilizar quadro
