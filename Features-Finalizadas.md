@@ -10,3 +10,6 @@
 * Campo para URL Wiki em estoria.
 * Visualizar detalhamente de uma tarefa
 * Possibilidade de Analisar Estoria
+* Correções Layout + Chat + Varcar para Text Tarefa
+* Ordenar Tarefas
+* Remover time session
