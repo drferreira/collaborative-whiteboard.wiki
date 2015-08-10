@@ -3,6 +3,7 @@ Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
 * (Andamento) Troca de mecanismo de deleção de tarefa
+* Abrir tarefa dentro do quadro
 * Link para disponibilizar quadro
 * Adicionar dados da iteração na tela de configuração
 * Adicionar Validação para Edição de Branch (Nome)
