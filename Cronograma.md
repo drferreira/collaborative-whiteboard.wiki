@@ -2,7 +2,6 @@ Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
-* (Andamento) Gerencia de tarefas atraves do quadro
 * Troca de mecanismo de deleção de tarefa
 * Link para disponibilizar quadro
 * Adicionar dados da iteração na tela de configuração
