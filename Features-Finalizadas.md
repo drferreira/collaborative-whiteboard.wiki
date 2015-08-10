@@ -13,3 +13,4 @@
 * Correções Layout + Chat + Varcar para Text Tarefa
 * Ordenar Tarefas
 * Remover time session
+* Gerencia de tarefas atraves do quadro
