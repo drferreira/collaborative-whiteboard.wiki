@@ -2,8 +2,8 @@ Ola amigo!
 Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
-* (Andamento) 
-* Abrir tarefa dentro do quadro
+
+* (Andamento) Abrir tarefa dentro do quadro
 * Link para disponibilizar quadro
 * Adicionar dados da iteração na tela de configuração
 * Adicionar Validação para Edição de Branch (Nome)
