@@ -1,3 +1,4 @@
+* Troca de mecanismo de deleção de tarefa
 * Visualização de tarefas no Quadro
 * Adição de filtros para Backlog
 * Reformulação de Backlog
