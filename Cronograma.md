@@ -3,7 +3,7 @@ Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
 
-* (css-refactor) Correções de Scrol de adição de padrões para css
+* (css-refactor) Correções de Scroll e adição de padrões para css
 * Link para disponibilizar quadro
 * Adicionar dados da iteração na tela de configuração
 * Adicionar Validação para Edição de Branch (Nome)
