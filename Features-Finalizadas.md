@@ -1,3 +1,4 @@
+* Adicionar dados da iteração na tela de configuração
 * Correções de Scroll e adição de padrões para css
 * Troca de mecanismo de deleção de tarefa
 * Visualização de tarefas no Quadro
