@@ -3,6 +3,7 @@ Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
 
+* (user-profile) Perfil de Usuario
 * Link para disponibilizar quadro
 * Adicionar Validação para Edição de Branch (Nome)
 * Abrir detalhes da estoria dentro da pagina iteração
