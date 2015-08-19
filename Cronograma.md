@@ -3,7 +3,6 @@ Abaixo segue lista de features planejadas para o projeto.
 
 ### Próximas features:
 
-* (iteration-data) Adicionar dados da iteração na tela de configuração
 * Link para disponibilizar quadro
 * Adicionar Validação para Edição de Branch (Nome)
 * Abrir detalhes da estoria dentro da pagina iteração
