@@ -37,6 +37,7 @@ _JAVASCRIPT_
               "code": "NOME DO PROJETO-ARE-1-2",
               "estimatedTime": "Jan 1, 1970 5:00:00 AM",
               "subject": "Assunto da Tarefa",
+              "profilePicture": "iVbai3NDh3515usdN3dnio1sbudas12oubybd",
               "description": "Descrição da Tarefa",
               "taskStatus": {
                 "value": "BUSY",
@@ -48,6 +49,7 @@ _JAVASCRIPT_
               "code": "NOME DO PROJETO-ARE-1-4",
               "estimatedTime": "Jan 1, 1970 11:00:00 AM",
               "subject": "Assunto da Tarefa",
+              "profilePicture": "iVbai3NDh3515usdN3dnio1sbudas12oubybd",
               "description": "\u003cfont face\u003d\"Arial, Verdana\"\u003e\u003cspan style\u003d\"font-size: 13.3333330154419px;\"\u003eDescrição da Tarefa\u003c/span\u003e\u003c/font\u003e",
               "taskStatus": {
                 "value": "FROZEN",
@@ -59,6 +61,7 @@ _JAVASCRIPT_
               "code": "NOME DO PROJETO-ARE-1-1",
               "estimatedTime": "Jan 1, 1970 6:00:00 AM",
               "subject": "Assunto da Tarefa",
+              "profilePicture": "iVbai3NDh3515usdN3dnio1sbudas12oubybd",
               "description": "Descrição da Tarefa",
               "taskStatus": {
                 "value": "AVAILABLE",
@@ -70,6 +73,7 @@ _JAVASCRIPT_
               "code": "NOME DO PROJETO-ARE-1-3",
               "estimatedTime": "Jan 1, 1970 12:00:00 PM",
               "subject": "Assunto da Tarefa",
+              "profilePicture": "iVbai3NDh3515usdN3dnio1sbudas12oubybd",
               "description": "\u003cfont face\u003d\"Arial, Verdana\"\u003e\u003cspan style\u003d\"font-size: 13.3333330154419px;\"\u003eDescrição da Tarefa\u003c/span\u003e\u003c/font\u003e",
               "taskStatus": {
                 "value": "FINALIZED",
